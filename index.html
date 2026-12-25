@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Cake Princess Restaurant, Bastos, Yaoundé</title>
+<meta name="description" content="Plats camerounais, grillades, burgers et pizzas à Bastos, Yaoundé. Le menu change chaque jour. Commandez ou réservez sur WhatsApp.">
+<meta name="theme-color" content="#2a0911">
+<link rel="icon" href="img/icone.png"><link rel="apple-touch-icon" href="img/icone.png">
+<meta property="og:type" content="website"><meta property="og:title" content="Cake Princess Restaurant, Bastos">
+<meta property="og:description" content="Le menu du jour, la commande et la réservation, directement sur WhatsApp.">
+<meta property="og:url" content="https://aretouyaphassan-cloud.github.io/cakeprincess/"><meta property="og:image" content="https://aretouyaphassan-cloud.github.io/cakeprincess/img/partage.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="robots" content="noindex,nofollow">
+<link rel="preload" href="img/league-gothic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="saut" href="#menu" data-t="saut"></a>
+<header class="haut">
+  <a href="#semaine" class="logo"><img src="img/logo.webp" width="420" height="220" alt="Cake Princess Restaurant"></a>
+  <nav aria-label="Menu du site"><a href="#menu" data-t="nMenu"></a><a href="#reserver" data-t="nTable"></a><a href="#venir" data-t="nVenir"></a></nav>
+  <button class="langue" id="langue" type="button"></button>
+  <button class="sac" id="sac" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 8h14l-1.2 12H6.200zM8.500 8a3.500 3.500 0 0 1 7 0"/></svg><span data-t="sac"></span><b id="nb">0</b></button>
+</header>
+
+<main>
+<section class="semaine" id="semaine">
+  <div class="scene">
+    <div class="soie" aria-hidden="true"></div>
+    <div class="sapin" id="sapin" aria-hidden="true" hidden></div>
+    <div class="col"><div class="mots">
+      <h1 data-t="h1"></h1>
+      <p class="jour" id="jour" aria-hidden="true"></p>
+    </div>
+    <div class="plat" id="plat"></div></div>
+    <div class="plateau" id="plateau"></div>
+    <div class="points" id="points"></div>
+  </div>
+</section>
+
+<section class="menu" id="menu">
+  <svg class="vague" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true"><path class="fond" d="M0 40C240 120 480 130 760 76S1220 0 1440 52V120H0z"/><path class="fil" d="M0 40C240 120 480 130 760 76S1220 0 1440 52"/></svg>
+  <div class="large">
+    <div class="titre"><img src="img/couronne.webp" width="240" height="195" alt=""><h2 data-t="hMenu"></h2><p id="quand"></p></div>
+    <div class="jours" id="jours" role="tablist"></div>
+    <div id="liste" role="tabpanel" tabindex="-1"></div>
+    <p class="note" data-t="note"></p>
+  </div>
+</section>
+
+<section class="livraison">
+  <div class="photo"><img src="img/burger.webp" width="900" height="800" loading="lazy" alt="Burger et frites servis sur une planche"></div>
+  <div class="texte"><img class="couverts" src="img/couverts.webp" width="360" height="766" loading="lazy" alt=""><h2 data-t="hLiv"></h2><p data-t="pLiv"></p><button class="or" type="button" data-ouvre="sac" data-t="bLiv"></button></div>
+</section>
+
+<section class="reserver" id="reserver">
+  <img class="salle" src="img/salle.webp" width="1284" height="643" loading="lazy" alt="La salle du restaurant : tables dressées, chaises vertes et lustres dorés">
+  <form class="carte" id="table" novalidate>
+    <h2 data-t="hTable"></h2>
+    <div class="deux"><label><span data-t="fDate"></span><input type="date" id="td" required></label><label><span data-t="fHeure"></span><select id="th"></select></label></div>
+    <div class="ligne"><span data-t="fPers"></span><div class="pas"><button type="button" id="tm" data-a="moins">−</button><output id="tp">2</output><button type="button" id="tq" data-a="plus">+</button></div></div>
+    <label><span data-t="fNom"></span><input id="tn" autocomplete="given-name" required></label>
+    <label><span data-t="fMot"></span><input id="tx"></label>
+    <p class="err" id="te" role="alert"></p>
+    <button class="or" data-t="bTable"></button>
+    <p class="petit" data-t="wa"></p>
+  </form>
+</section>
+
+<section class="venir" id="venir">
+  <div class="large">
+    <div class="titre"><h2 data-t="hVenir"></h2><p class="etat" id="etat"></p></div>
+    <div class="lieux">
+      <article><h3>Carrefour Bastos</h3><p data-t="lieu1"></p><a class="lien" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Cake%20Princess%20Restaurant%20Bastos%20Yaound%C3%A9" data-t="route"></a></article>
+      <article><h3>Total Jouvence</h3><p data-t="lieu2"></p><a class="lien" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Total%20Jouvence%20Yaound%C3%A9" data-t="route"></a></article>
+      <article><h3 data-t="tel"></h3><p class="tels"><a href="tel:+237680634370">680 634 370</a><a href="tel:+237695539563">695 539 563</a></p><a class="lien" target="_blank" rel="noopener" href="https://www.facebook.com/cakeprincess100">Facebook</a></article>
+    </div>
+  </div>
+</section>
+</main>
+<footer><img src="img/devise.webp" alt="Good Food, Great Mood" id="devise" loading="lazy"><p>Cake Princess Restaurant, Yaoundé</p></footer>
+
+<div class="bas"><button type="button" data-ouvre="sac" class="or" id="basSac"></button><a href="#reserver" data-t="nTable"></a></div>
+
+<dialog id="panier" aria-labelledby="pt">
+  <div class="tete"><h2 id="pt" data-t="hSac"></h2><button type="button" id="ferme">×</button></div>
+  <div id="lignes"></div>
+  <form id="cde" novalidate>
+    <fieldset class="modes" id="modes"></fieldset>
+    <label><span data-t="fNom"></span><input id="cn" autocomplete="given-name"></label>
+    <label id="cqb"><span data-t="fQuartier"></span><input id="cq"></label>
+    <label><span data-t="fNote"></span><input id="cx"></label>
+    <p class="err" id="ce" role="alert"></p>
+    <div class="total"><span data-t="total"></span><b id="tot"></b></div>
+    <button class="or" data-t="bCde"></button>
+    <p class="petit" data-t="wa"></p>
+  </form>
+</dialog>
+<script src="menu.js"></script><script src="site.js"></script>
+</body>
+</html>
